@@ -92,6 +92,9 @@ c-programming/
 ├── .gitignore
 ├── LICENSE
 └── README.md
+
+```
+
 ---
 
 ## 🛠️ Tools and Technologies
