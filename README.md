@@ -19,7 +19,7 @@ Welcome to my **C Programming** learning repository!
 
 This repository documents my structured journey of learning C, from fundamental concepts to advanced topics, problem-solving and practical projects.
 
-Each module contains organized learning notes, explanations, examples and independent practice exercises. Practical source-code programs are being added alongside the documentation as the repository develops.
+Each module contains organized learning notes, detailed explanations, examples and independent practice exercises. Practical source-code programs are maintained in dedicated `programs/` folders within the respective modules.
 
 The goal is to build a strong programming foundation through consistent learning, revision and hands-on practice.
 
@@ -37,16 +37,18 @@ The learning material is organized into 10 progressive modules.
 | 04 | [🔄 Loops](04-Loops/README.md) | Iteration using for, while, do-while and nested loops | ✅ Guide complete |
 | 05 | [📚 Arrays and Strings](05-Arrays-and-Strings/README.md) | Array operations, multidimensional arrays and string manipulation | ✅ Guide complete |
 | 06 | [⚙️ Functions](06-Functions/README.md) | Function declaration, arguments, return values, recursion and storage classes | ✅ Guide complete |
-| 07 | 👉 Pointers | Pointer fundamentals, memory addresses and pointer operations | 🔜 Upcoming |
-| 08 | 🏗️ Structures and Unions | User-defined data types and memory organization | 🔜 Upcoming |
+| 07 | [👉 Pointers](07-Pointers/README.md) | Pointer fundamentals, memory addresses, pointer operations and pointer applications | ✅ Guide complete |
+| 08 | [🏗️ Structures and Unions](08-Structures-and-Unions/README.md) | User-defined data types, structures, unions and memory organization | ✅ Guide complete |
 | 09 | 📂 File Handling | Reading, writing and managing files in C | 🔜 Upcoming |
 | 10 | 🚀 Mini Projects | Applying C concepts through practical projects | 🔜 Upcoming |
 
-**Progress note:** “Guide complete” means the learning documentation for that module is written. It does not mean that all practical programs or exercises have been completed.
+**Progress note:** "Guide complete" means the learning documentation for that module is written. Practical program creation and code verification are tracked separately.
 
 ---
 
 ## 📂 Repository Structure
+
+The repository follows a module-based organization. Each completed module has its own documentation and practical source-code collection.
 
 ```text
 c-programming/
@@ -54,41 +56,42 @@ c-programming/
 ├── 01-Basics/
 │   ├── README.md
 │   └── programs/
-│       ├── 01-hello-world.c
-│       ├── 02-program-structure.c
-│       ├── 03-variables-and-data-types.c
-│       ├── 04-input-and-output.c
-│       ├── 05-format-specifiers.c
-│       ├── 06-constants.c
-│       └── 07-comments.c
 │
 ├── 02-Operators/
-│   └── README.md
+│   ├── README.md
+│   └── programs/
 │
 ├── 03-Control-Statements/
-│   └── README.md
+│   ├── README.md
+│   └── programs/
 │
 ├── 04-Loops/
-│   └── README.md
+│   ├── README.md
+│   └── programs/
 │
 ├── 05-Arrays-and-Strings/
-│   └── README.md
+│   ├── README.md
+│   └── programs/
 │
 ├── 06-Functions/
-│   └── README.md
+│   ├── README.md
+│   └── programs/
 │
 ├── 07-Pointers/
+│   ├── README.md
+│   └── programs/
+│
 ├── 08-Structures-and-Unions/
+│   ├── README.md
+│   └── programs/
+│
 ├── 09-File-Handling/
+│
 ├── 10-Mini-Projects/
 │
 ├── .gitignore
 ├── LICENSE
 └── README.md
-```
-
-The structure above reflects the current tracked learning files. Practical program collections will be organized into dedicated `programs/` folders within their respective modules as they are added.
-
 ---
 
 ## 🛠️ Tools and Technologies
@@ -112,6 +115,7 @@ Through this repository, I aim to:
 - Develop strong logical and problem-solving skills.
 - Learn programming concepts through practical examples.
 - Understand memory management and pointers.
+- Work with structures, unions and file handling.
 - Improve coding practices and debugging skills.
 - Build confidence in writing, compiling and executing C programs.
 - Develop practical projects using C.
@@ -126,11 +130,11 @@ Through this repository, I aim to:
 | Metric | Progress |
 |---|---:|
 | Total learning modules | 10 |
-| Documentation guides completed | 6 |
-| Documentation guides upcoming | 4 |
-| Documentation completion | 60% |
+| Documentation guides completed | 8 |
+| Documentation guides upcoming | 2 |
+| Documentation completion | 80% |
 
-**Documentation progress:** 6 out of 10 module guides completed.
+**Documentation progress:** 8 out of 10 module guides completed.
 
 </details>
 
@@ -139,10 +143,13 @@ Through this repository, I aim to:
 
 | Metric | Progress |
 |---|---:|
-| Tracked C source files currently in the repository | 1 |
-| Practical program collections planned for Modules 01–06 | In progress |
+| Modules with practical program collections | 8 |
+| Modules with practical programs still to be added | 2 |
+| Practical program collections | Modules 01–08 |
 
-The practical-program count is tracked separately from documentation progress. A completed guide does not automatically mark its practical implementation as complete.
+Practical programs are organized into individual C source files inside each module's `programs/` directory.
+
+Program creation and code verification are separate activities. Programs that have been added to the repository are not automatically considered compiled or tested.
 
 </details>
 
@@ -150,13 +157,14 @@ The practical-program count is tracked separately from documentation progress. A
 
 ## 💡 Repository Guidelines
 
-- Each completed module has its own README containing structured learning material.
-- Keep source-code programs in the `programs/` folder of the relevant module as those collections are introduced.
+- Each module has its own README containing structured learning material.
+- Keep source-code programs in the `programs/` folder of the relevant module.
 - Use clear file names that describe the concept demonstrated.
 - Keep examples readable and beginner-friendly.
 - Leave practice exercises unsolved so they can be attempted independently.
 - Verify code examples and internal Markdown links when updating the repository.
-- Update the learning progress only when the corresponding work is actually complete.
+- Compile and test practical programs during revision.
+- Update learning progress only when the corresponding work is actually complete.
 
 ---
 
