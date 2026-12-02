@@ -39,7 +39,7 @@ The learning material is organized into 10 progressive modules.
 | 06 | [⚙️ Functions](06-Functions/README.md) | Function declaration, arguments, return values, recursion and storage classes | ✅ Guide complete |
 | 07 | [👉 Pointers](07-Pointers/README.md) | Pointer fundamentals, memory addresses, pointer operations and pointer applications | ✅ Guide complete |
 | 08 | [🏗️ Structures and Unions](08-Structures-and-Unions/README.md) | User-defined data types, structures, unions and memory organization | ✅ Guide complete |
-| 09 | 📂 File Handling | Reading, writing and managing files in C | 🔜 Upcoming |
+| 09 | [📂 File Handling](09-File-Handling/README.md) | Reading, writing and managing files in C | ✅ Guide complete |
 | 10 | 🚀 Mini Projects | Applying C concepts through practical projects | 🔜 Upcoming |
 
 **Progress note:** "Guide complete" means the learning documentation for that module is written. Practical program creation and code verification are tracked separately.
@@ -86,6 +86,8 @@ c-programming/
 │   └── programs/
 │
 ├── 09-File-Handling/
+│   ├── README.md
+│   └── programs/
 │
 ├── 10-Mini-Projects/
 │
@@ -133,11 +135,11 @@ Through this repository, I aim to:
 | Metric | Progress |
 |---|---:|
 | Total learning modules | 10 |
-| Documentation guides completed | 8 |
-| Documentation guides upcoming | 2 |
-| Documentation completion | 80% |
+| Documentation guides completed | 9 |
+| Documentation guides upcoming | 1 |
+| Documentation completion | 90% |
 
-**Documentation progress:** 8 out of 10 module guides completed.
+**Documentation progress:** 9 out of 10 module guides completed.
 
 </details>
 
