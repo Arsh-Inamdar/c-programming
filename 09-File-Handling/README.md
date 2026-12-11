@@ -2181,36 +2181,36 @@ Programs will be maintained separately in the `programs/` directory.
 
 | No. | Program | Source File |
 |---:|---|---|
-| 01 | Create and open a file | `programs/01-create-file.c` |
-| 02 | Write text to a file | `programs/02-write-to-file.c` |
-| 03 | Read text from a file | `programs/03-read-from-file.c` |
-| 04 | Append data to a file | `programs/04-append-to-file.c` |
-| 05 | Read a file character by character | `programs/05-read-character-by-character.c` |
-| 06 | Write characters to a file | `programs/06-write-characters-to-file.c` |
-| 07 | Read a line using fgets | `programs/07-read-line-using-fgets.c` |
-| 08 | Write strings using fputs | `programs/08-write-strings-using-fputs.c` |
-| 09 | Read formatted data using fscanf | `programs/09-read-formatted-data.c` |
-| 10 | Write formatted data using fprintf | `programs/10-write-formatted-data.c` |
-| 11 | Count characters in a file | `programs/11-count-characters.c` |
-| 12 | Count lines in a file | `programs/12-count-lines.c` |
-| 13 | Count words in a file | `programs/13-count-words.c` |
-| 14 | Copy contents of one file to another | `programs/14-copy-file.c` |
-| 15 | Compare two text files | `programs/15-compare-files.c` |
-| 16 | Search for a word in a file | `programs/16-search-word-in-file.c` |
-| 17 | Convert file contents to uppercase | `programs/17-convert-to-uppercase.c` |
-| 18 | Merge two text files | `programs/18-merge-files.c` |
-| 19 | Demonstrate file opening modes | `programs/19-file-opening-modes.c` |
-| 20 | Demonstrate EOF and file error checking | `programs/20-eof-and-error-checking.c` |
-| 21 | Write integers to a binary file | `programs/21-write-binary-data.c` |
-| 22 | Read integers from a binary file | `programs/22-read-binary-data.c` |
-| 23 | Write a structure to a binary file | `programs/23-write-structure-to-file.c` |
-| 24 | Read a structure from a binary file | `programs/24-read-structure-from-file.c` |
-| 25 | Store multiple student records | `programs/25-store-student-records.c` |
-| 26 | Search student records in a file | `programs/26-search-student-records.c` |
-| 27 | Demonstrate fseek and ftell | `programs/27-file-positioning.c` |
-| 28 | Demonstrate rewind | `programs/28-rewind-file.c` |
-| 29 | Rename and delete a file | `programs/29-rename-and-delete-file.c` |
-| 30 | File-based student record management | `programs/30-student-record-management.c` |
+| 01 | Create and open a file | [01-create-file.c](programs/01-create-file.c) |
+| 02 | Write text to a file | [02-write-to-file.c](programs/02-write-to-file.c) |
+| 03 | Read text from a file | [03-read-from-file.c](programs/03-read-from-file.c) |
+| 04 | Append data to a file | [04-append-to-file.c](programs/04-append-to-file.c) |
+| 05 | Read a file character by character | [05-read-character-by-character.c](programs/05-read-character-by-character.c) |
+| 06 | Write characters to a file | [06-write-characters-to-file.c](programs/06-write-characters-to-file.c) |
+| 07 | Read a line using fgets | [07-read-line-using-fgets.c](programs/07-read-line-using-fgets.c) |
+| 08 | Write strings using fputs | [08-write-strings-using-fputs.c](programs/08-write-strings-using-fputs.c) |
+| 09 | Read formatted data using fscanf | [09-read-formatted-data.c](programs/09-read-formatted-data.c) |
+| 10 | Write formatted data using fprintf | [10-write-formatted-data.c](programs/10-write-formatted-data.c) |
+| 11 | Count characters in a file | [11-count-characters.c](programs/11-count-characters.c) |
+| 12 | Count lines in a file | [12-count-lines.c](programs/12-count-lines.c) |
+| 13 | Count words in a file | [13-count-words.c](programs/13-count-words.c) |
+| 14 | Copy contents of one file to another | [14-copy-file.c](programs/14-copy-file.c) |
+| 15 | Compare two text files | [15-compare-files.c](programs/15-compare-files.c) |
+| 16 | Search for a word in a file | [16-search-word-in-file.c](programs/16-search-word-in-file.c) |
+| 17 | Convert file contents to uppercase | [17-convert-to-uppercase.c](programs/17-convert-to-uppercase.c) |
+| 18 | Merge two text files | [18-merge-files.c](programs/18-merge-files.c) |
+| 19 | Demonstrate file opening modes | [19-file-opening-modes.c](programs/19-file-opening-modes.c) |
+| 20 | Demonstrate EOF and file error checking | [20-eof-and-error-checking.c](programs/20-eof-and-error-checking.c) |
+| 21 | Write integers to a binary file | [21-write-binary-data.c](programs/21-write-binary-data.c) |
+| 22 | Read integers from a binary file | [22-read-binary-data.c](programs/22-read-binary-data.c) |
+| 23 | Write a structure to a binary file | [23-write-structure-to-file.c](programs/23-write-structure-to-file.c) |
+| 24 | Read a structure from a binary file | [24-read-structure-from-file.c](programs/24-read-structure-from-file.c) |
+| 25 | Store multiple student records | [25-store-student-records.c](programs/25-store-student-records.c) |
+| 26 | Search student records in a file | [26-search-student-records.c](programs/26-search-student-records.c) |
+| 27 | Demonstrate fseek and ftell | [27-file-positioning.c](programs/27-file-positioning.c) |
+| 28 | Demonstrate rewind | [28-rewind-file.c](programs/28-rewind-file.c) |
+| 29 | Rename and delete a file | [29-rename-and-delete-file.c](programs/29-rename-and-delete-file.c) |
+| 30 | File-based student record management | [30-student-record-management.c](programs/30-student-record-management.c) |
 
 ---
 
@@ -2257,12 +2257,12 @@ Programs will be maintained separately in the `programs/` directory.
 
 #### Practical Implementation
 
-- [ ] Complete basic file creation and writing programs.
-- [ ] Complete text-reading and appending programs.
-- [ ] Complete file-processing programs.
-- [ ] Complete binary file programs.
-- [ ] Complete structure-based file programs.
-- [ ] Build the student record management application.
+- [x] Complete basic file creation and writing programs.
+- [x] Complete text-reading and appending programs.
+- [x] Complete file-processing programs.
+- [x] Complete binary file programs.
+- [x] Complete structure-based file programs.
+- [x] Build the student record management application.
 - [ ] Review and revise the completed programs.
 
 ### 22.2 Module Completion Status
@@ -2271,11 +2271,11 @@ Before marking this module complete, make sure you have:
 
 - [ ] Read and understood all documentation sections.
 - [ ] Practiced the important file-handling functions.
-- [ ] Created the practical programs in the `programs/` directory.
-- [ ] Compiled and tested the programs.
+- [x] Created the practical programs in the `programs/` directory.
+- [x] Compiled and tested the programs.
 - [ ] Reviewed common mistakes and best practices.
 - [ ] Completed the learning checklist.
-- [ ] Updated the repository README and roadmap.
+- [x] Updated the repository README and roadmap.
 
 ### 22.3 Navigation
 
